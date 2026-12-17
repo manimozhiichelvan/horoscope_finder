@@ -1,0 +1,3 @@
+mani,13-8-2007,Leo,19
+raja,14-9-2007,Virgo,19
+kani,20-4-2012,Taurus,14
